@@ -764,3 +764,324 @@ footer {
   color: rgb(0, 136, 255);
   font-weight: bold;
 }
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+nav .nav-container {
+  width: 100%;
+  padding: 0 24px;
+  gap: 16px;
+}
+
+nav .nav-container h3 {
+  margin-right: auto;
+}
+
+nav .nav-container img,
+nav .nav-container a,
+nav .nav-links {
+  margin: 0;
+}
+
+nav .nav-links {
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+header {
+  padding: 0 20px;
+}
+
+.events header p,
+.join header p {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.index .s1,
+.index .s2,
+.index .s3,
+.about .s1,
+.events .s1,
+.events .s2,
+.events .s3,
+.join .s1,
+.join .s2 {
+  margin-left: 4%;
+  margin-right: 4%;
+  padding: 4%;
+}
+
+.index .s1 {
+  gap: 30px;
+}
+
+.logo {
+  flex: 0 1 400px;
+  min-width: 0;
+  height: auto;
+  margin: 0;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.content h4 {
+  margin-right: 0;
+  width: fit-content;
+  max-width: 100%;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.index .s2 .activities {
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.index .s2 .activities .activity {
+  flex: 1 1 230px;
+  max-width: 420px;
+  width: auto;
+  height: auto;
+  min-height: 250px;
+  margin: 0;
+}
+
+.index .s3 .s3c {
+  gap: 24px;
+}
+
+.index .s3 .s3c .d1 {
+  margin-right: 0;
+}
+
+.index .s3 .s3c .d2 {
+  flex-wrap: wrap;
+}
+
+.index .s3 .s3c .d2 .btn1,
+.index .s3 .s3c .d2 .btn2 {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.events iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.join form {
+  min-width: 0;
+}
+
+.big-footer {
+  padding-left: 4%;
+  padding-right: 4%;
+}
+
+.big-footer .footer-container div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1000px) {
+  nav .nav-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav .nav-container h3 {
+    margin-right: 0;
+  }
+
+  nav .nav-links {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .index .s1 {
+    flex-direction: column;
+  }
+
+  .logo {
+    flex: none;
+    width: 300px;
+    max-width: 100%;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .index .s3 .s3c {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .index .s3 .s3c .d2 {
+    justify-content: center;
+  }
+
+  .about table,
+  .events table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .events table th,
+  .events table td,
+  .events table .name,
+  .events table .tr1 {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  nav .nav-container {
+    padding: 0 12px;
+    gap: 10px;
+  }
+
+  nav .nav-container h3 {
+    font-size: 17px;
+    text-align: center;
+  }
+
+  nav .nav-container img {
+    width: 48px;
+  }
+
+  nav .nav-container a {
+    font-size: 15px;
+  }
+
+  nav .nav-links {
+    gap: 12px;
+  }
+
+  header,
+  .about header,
+  .events header {
+    margin-top: 30px;
+  }
+
+  header h1,
+  .about header h1 {
+    font-size: 32px;
+  }
+
+  header p,
+  .about header p,
+  .events header p,
+  .join header p {
+    font-size: 18px;
+  }
+
+  .index .s1,
+  .index .s2,
+  .index .s3,
+  .about .s1,
+  .events .s1,
+  .events .s2,
+  .events .s3,
+  .join .s1,
+  .join .s2 {
+    margin-top: 25px;
+    margin-left: 12px;
+    margin-right: 12px;
+    padding: 20px;
+  }
+
+  .content h4,
+  .index .s2 h2,
+  .index .s3 .s3c .d1 h2,
+  .about .h3,
+  .events .s1 h2,
+  .events .s2 h2,
+  .events .s3 h2,
+  .join .s1 h2,
+  .join .s2 h2 {
+    font-size: 24px;
+    overflow-wrap: anywhere;
+  }
+
+  .content pre,
+  .about p,
+  .about .p1,
+  .about ul li,
+  .about ol li {
+    font-size: 18px;
+  }
+
+  .about ul,
+  .about ol {
+    margin-left: 20px;
+  }
+
+  .index .s2 .activities .activity {
+    flex-basis: 100%;
+    min-height: 0;
+  }
+
+  .index .s3 .s3c .d2 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .index .s3 .s3c .d2 a {
+    text-align: center;
+  }
+
+  .about table th,
+  .about table td,
+  .events table th,
+  .events table td {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .events .s2 div {
+    padding: 16px;
+  }
+
+  .events .s2 div .in,
+  .events .s3 .in2 {
+    padding: 10px;
+    overflow-wrap: anywhere;
+  }
+
+  .join form button {
+    width: 100%;
+  }
+
+  .join .s2 {
+    overflow-wrap: anywhere;
+  }
+
+  .big-footer .footer-container {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .big-footer .footer-container div {
+    width: 100%;
+  }
+}
